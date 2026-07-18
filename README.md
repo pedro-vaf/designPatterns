@@ -1,4 +1,4 @@
-# Avaliacao III - Padroes de Projeto
+# Avaliacao III - Padrões de Projeto
 
 Esta solução separa o motor técnico (`Timeline`) do domínio comercial. A `Timeline`
 continua sabendo renderizar e calcular sua duração; os produtos comerciais apenas
